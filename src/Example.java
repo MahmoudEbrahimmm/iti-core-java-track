@@ -1,43 +1,44 @@
 package src;
 
-import java.util.Scanner;
+import java.util.Arrays;
 
 public class Example {
 public static void main(String[] args) {
-    // int myChar = 65;
-    // System.out.println(myChar);
-    // System.out.println((char)myChar);
 
-    // Ternary Operator
-    // int myVar = 10;
-    // String result = myVar <= 8 ? "Msh Wow" : "WoW";
-    // System.out.println(result);
+    String[] names = {"ali","Mahmoud","Ebrahim","Osama","Farag","Mazen"};
+    System.out.println(names[1] + names[2]);
 
-    // Scanner input = new  Scanner(System.in);
-    // String names = input.next();
+    int[] myNumber = {1,2,3,4};
+    myNumber[3] = 2003;
+    System.out.println(myNumber[3]);
 
-    // switch(names){
-    //     case "Ali","Mosatafa","Ahmed" -> System.out.println("My name is :(");
-    //     case "Mahmoud" -> System.out.println("He is: ");
-    //     default -> System.out.println("Hamada");
-    // }
+    int[] myArray = new int[4];
+    myArray[0] = 5;
+    myArray[1] = 7;
+    myArray[2] = 9;
+    myArray[3] = 1;
+    Arrays.sort(myArray);
+    System.out.println(Arrays.toString(myArray));
+    //System.out.println(Arrays.equals(myNumber, myArray));
+    System.out.println(myArray.length);
+        System.out.println("=======================================");
+    for (String item : names) {
+        System.out.println(item);
+    }
+        System.out.println("=======================================");
 
-    // for (int i = 0; i <= 6; i++) {
-    //     System.out.println(i);
-    // }
+    for (int i = 0; i < names.length; i++) {
+        names[i] = "(: " + names[i] + " :)";
+        System.out.println(names[i]);
+    }
+        System.out.println("=======================================");
 
-    // for loop
-    // for (char myChar = 'A'; myChar < 'Z'; myChar++) {
-    //     System.out.println(myChar);
-    // }
 
-    for (int i = 0; i < 6; i++) {
-        if (i == 4) {
-            System.out.println("WoW");
-            //break;
-            continue;
-        }
-        System.out.println("i: " + i);
+    int[][] hybrid = new int[2][4];
+    hybrid[0][1] = 101;
+
+    for (int[] item : hybrid) {
+        System.out.println(Arrays.toString(item));
     }
 }
 
